@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: var(--font-space-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-mono: var(--font-space-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+
+  --color-background: #f6f7f2;
+  --color-surface: #fbfcf7;
+  --color-card: #ffffff;
+  --color-card-elevated: #f3f8fb;
+  --color-foreground: #1a1a1a;
+  --color-foreground-2: #666666;
+  --color-foreground-3: rgba(26, 26, 26, 0.48);
+  --color-border: rgba(0, 0, 0, 0.14);
+  --color-border-strong: rgba(0, 0, 0, 0.25);
+  --color-accent: #ff5a3c;
+  --color-accent-hover: #e6482d;
+  --color-accent-soft: rgba(255, 90, 60, 0.16);
+  --color-accent-fg: #1a1a1a;
+
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-full: 0px;
+}
+
+:root,
+.light,
+.dark {
+  --background: #f6f7f2;
+  --foreground: #1a1a1a;
+  --muted: #666666;
+  --accent: #ff5a3c;
+  --accent-secondary: #36c2d7;
+  --accent-tertiary: #96d35f;
+  --border: rgba(0, 0, 0, 0.14);
+  --border-strong: rgba(0, 0, 0, 0.25);
+  --surface: #fbfcf7;
+  --black: #000000;
+
+  --card: #ffffff;
+  --card-elevated: #f3f8fb;
+  --foreground-2: #666666;
+  --foreground-3: rgba(26, 26, 26, 0.48);
+  --accent-hover: #e6482d;
+  --accent-soft: rgba(255, 90, 60, 0.16);
+  --accent-fg: #1a1a1a;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-full: 0px;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--background);
+    font-family: var(--font-space-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-space-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--black);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--black);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .editorial-label {
+    font-family: var(--font-space-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+  }
+
+  .editorial-heading {
+    font-family: var(--font-playfair), Georgia, "Times New Roman", serif;
+    letter-spacing: 0;
+  }
+
+  .hairline-grid {
+    background-image:
+      linear-gradient(to right, rgba(0, 0, 0, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.08) 1px, transparent 1px);
+    background-size: 8.333% 100%, 100% 64px;
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/postcss.config.mjs": {
+    "mtime": 1779378162.6016166,
+    "hash": "239f3ebf717465dc636818a1a619398d"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/next-env.d.ts": {
+    "mtime": 1779379554.2500505,
+    "hash": "2a74d3909800ca5467fa83b0ab4a4890"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/next.config.ts": {
+    "mtime": 1779379033.1858976,
+    "hash": "d6716f572037c436cc2db66099c2843a"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/app/layout.tsx": {
+    "mtime": 1779378614.2619739,
+    "hash": "bfe2a74a1a1ca34487cb9a2c7b5c423a"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/app/page.tsx": {
+    "mtime": 1779379362.5605335,
+    "hash": "e5e530a71309283303730bb401391949"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/app/api/feed/route.ts": {
+    "mtime": 1779378735.6348207,
+    "hash": "c42cb235f472dc5372caffc11c7bc2b1"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/app/api/og/quote/route.tsx": {
+    "mtime": 1779379407.704139,
+    "hash": "c34291204af27e36cd3b47134bc5e548"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/app/api/structure/route.ts": {
+    "mtime": 1779378764.893469,
+    "hash": "9668a5d9c61f0af74e6e968f2556ae4d"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/app/api/transcribe/route.ts": {
+    "mtime": 1779378744.7642508,
+    "hash": "7c35d37e28eb664eddc111ae02ce92ff"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/app/api/transcribe/[jobId]/route.ts": {
+    "mtime": 1779378755.266556,
+    "hash": "5b0174f7781a7edd8c08c60c9b9b09a4"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/supabase/schema.sql": {
+    "mtime": 1779379177.7769659,
+    "hash": "7d165a051caf010ff2734ae16f0ab713"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/theme-provider.tsx": {
+    "mtime": 1779378162.5866032,
+    "hash": "29be8e81b9c288e8585522e54d15c068"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/theme-toggle.tsx": {
+    "mtime": 1779378162.5873542,
+    "hash": "0267f14a2a394045c7670dc2ecbd86f2"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/ui/tabs.tsx": {
+    "mtime": 1779378162.593101,
+    "hash": "f5abf1d0bd0a7c50b768d50fcc2bb692"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/ui/card.tsx": {
+    "mtime": 1779378162.590298,
+    "hash": "12775fcdeb002704738769365efa9a2f"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/ui/popover.tsx": {
+    "mtime": 1779378162.5917752,
+    "hash": "c8f048b3a12e2ac071c0cb11eabf5742"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/ui/progress.tsx": {
+    "mtime": 1779378162.5921767,
+    "hash": "6d2f8936ee5139dd5bf633569e61be26"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/ui/scroll-area.tsx": {
+    "mtime": 1779378162.5924675,
+    "hash": "529a7106940f171a9edf3a8a2abef358"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/ui/badge.tsx": {
+    "mtime": 1779378162.5883372,
+    "hash": "573afb4b9fd0491225cd4de5f3879a10"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/ui/button.tsx": {
+    "mtime": 1779378162.5895023,
+    "hash": "1674ff463f4a46c46db4cac874cc70df"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/ui/select.tsx": {
+    "mtime": 1779378162.592836,
+    "hash": "bc2010eab27e061e8dd75887cfdb6258"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/components/ui/input.tsx": {
+    "mtime": 1779378162.5908625,
+    "hash": "a1ff32a251588336f1b6c854755bdbaf"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/lib/structure.ts": {
+    "mtime": 1779378723.4028916,
+    "hash": "df140355d4e107e4b9b43a86daf21570"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/lib/utils.ts": {
+    "mtime": 1779378162.597838,
+    "hash": "5a6fd53fdcf2be529e9cc0b718fde352"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/lib/chunk.ts": {
+    "mtime": 1779378162.5952418,
+    "hash": "f6abe2789905c3113aca2fda50972689"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/lib/types.ts": {
+    "mtime": 1779379088.2219768,
+    "hash": "4454d672ba0adf7c2226599c3fc4cff9"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/lib/podcast-feed.ts": {
+    "mtime": 1779378671.6870396,
+    "hash": "6bbfe79c0d80454086f764fff47849fb"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/lib/supabase.ts": {
+    "mtime": 1779378162.597133,
+    "hash": "6b4629152d17e6f56cf7989e0f32c71d"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/lib/speechmatics.ts": {
+    "mtime": 1779378692.7946963,
+    "hash": "280d4abf7586511728192e3fe85180df"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/README.md": {
+    "mtime": 1779379139.198677,
+    "hash": "0d5ff0834abb5ac457e1c8758888b1f9"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/design.md": {
+    "mtime": 1779379156.8260682,
+    "hash": "5c540c40a4d72952af660f8cd01a5381"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/pnpm-workspace.yaml": {
+    "mtime": 1779378162.6014,
+    "hash": "7c6e93b235ba7e364edd1c4b87dfc153"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/public/file.svg": {
+    "mtime": 1779378162.6019685,
+    "hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/public/vercel.svg": {
+    "mtime": 1779378162.60303,
+    "hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/public/next.svg": {
+    "mtime": 1779378162.6026871,
+    "hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/public/globe.svg": {
+    "mtime": 1779378162.6022027,
+    "hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "/Users/apple/Documents/AI-Demos/podcast-summariser-demo/public/window.svg": {
+    "mtime": 1779378162.6033406,
+    "hash": "a2760511c65806022ad20adf74370ff3"
+  }
+}
