@@ -17,8 +17,20 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Podcast Summariser - Chapters, speakers, quote cards",
-  description: "Paste a podcast RSS feed, transcribe episodes with speakers, and generate chapters plus shareable quote cards.",
+  metadataBase: new URL("https://podcast-summariser-demo.vercel.app"),
+  title: "Podcast Summariser Studio - Chapters, speakers, quote cards",
+  description: "Paste a podcast RSS feed, transcribe episodes with speakers, and generate expressive chapters plus share-ready quote-card PNGs.",
+  openGraph: {
+    title: "Podcast Summariser Studio",
+    description: "A Material 3 Expressive podcast tool for chapters, transcripts, speakers, and quote cards.",
+    images: ["/generated/hero-media-collage.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Podcast Summariser Studio",
+    description: "Paste a podcast feed and turn episodes into chapters, transcripts, and quote-card PNGs.",
+    images: ["/generated/hero-media-collage.png"],
+  },
 };
 
 export default function RootLayout({

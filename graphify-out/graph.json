@@ -88,7 +88,7 @@
       "label": "RootLayout()",
       "file_type": "code",
       "source_file": "app/layout.tsx",
-      "source_location": "L24",
+      "source_location": "L36",
       "id": "app_layout_rootlayout",
       "community": 7,
       "norm_label": "rootlayout()"
@@ -106,16 +106,34 @@
       "label": "QUICK_FEEDS",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L22",
+      "source_location": "L32",
       "id": "app_page_quick_feeds",
       "community": 0,
       "norm_label": "quick_feeds"
     },
     {
+      "label": "TEXTURES",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L38",
+      "id": "app_page_textures",
+      "community": 0,
+      "norm_label": "textures"
+    },
+    {
+      "label": "TILE_TONES",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L47",
+      "id": "app_page_tile_tones",
+      "community": 0,
+      "norm_label": "tile_tones"
+    },
+    {
       "label": "Stage",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L28",
+      "source_location": "L56",
       "id": "app_page_stage",
       "community": 0,
       "norm_label": "stage"
@@ -124,7 +142,7 @@
       "label": "TranscriptTurn",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L30",
+      "source_location": "L58",
       "id": "app_page_transcriptturn",
       "community": 0,
       "norm_label": "transcriptturn"
@@ -133,7 +151,7 @@
       "label": "formatDate()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L38",
+      "source_location": "L66",
       "id": "app_page_formatdate",
       "community": 0,
       "norm_label": "formatdate()"
@@ -142,7 +160,7 @@
       "label": "formatDuration()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L43",
+      "source_location": "L71",
       "id": "app_page_formatduration",
       "community": 0,
       "norm_label": "formatduration()"
@@ -151,7 +169,7 @@
       "label": "formatTimestamp()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L50",
+      "source_location": "L78",
       "id": "app_page_formattimestamp",
       "community": 0,
       "norm_label": "formattimestamp()"
@@ -160,7 +178,7 @@
       "label": "estimateSeconds()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L60",
+      "source_location": "L88",
       "id": "app_page_estimateseconds",
       "community": 0,
       "norm_label": "estimateseconds()"
@@ -169,7 +187,7 @@
       "label": "sleep()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L65",
+      "source_location": "L93",
       "id": "app_page_sleep",
       "community": 0,
       "norm_label": "sleep()"
@@ -178,7 +196,7 @@
       "label": "toTurns()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L69",
+      "source_location": "L97",
       "id": "app_page_toturns",
       "community": 0,
       "norm_label": "toturns()"
@@ -187,7 +205,7 @@
       "label": "quoteImageUrl()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L93",
+      "source_location": "L121",
       "id": "app_page_quoteimageurl",
       "community": 0,
       "norm_label": "quoteimageurl()"
@@ -196,34 +214,61 @@
       "label": "tweetUrl()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L103",
+      "source_location": "L131",
       "id": "app_page_tweeturl",
       "community": 0,
       "norm_label": "tweeturl()"
     },
     {
+      "label": "stageLabel()",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L136",
+      "id": "app_page_stagelabel",
+      "community": 0,
+      "norm_label": "stagelabel()"
+    },
+    {
       "label": "SectionLabel()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L108",
+      "source_location": "L145",
       "id": "app_page_sectionlabel",
       "community": 0,
       "norm_label": "sectionlabel()"
     },
     {
-      "label": "Stat()",
+      "label": "MetricPill()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L112",
-      "id": "app_page_stat",
+      "source_location": "L149",
+      "id": "app_page_metricpill",
       "community": 0,
-      "norm_label": "stat()"
+      "norm_label": "metricpill()"
+    },
+    {
+      "label": "ProgressStudio()",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L158",
+      "id": "app_page_progressstudio",
+      "community": 0,
+      "norm_label": "progressstudio()"
+    },
+    {
+      "label": "PhonePreview()",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L218",
+      "id": "app_page_phonepreview",
+      "community": 0,
+      "norm_label": "phonepreview()"
     },
     {
       "label": "Home()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L121",
+      "source_location": "L258",
       "id": "app_page_home",
       "community": 0,
       "norm_label": "home()"
@@ -1008,7 +1053,7 @@
       "source_file": "lib/types.ts",
       "source_location": "L1",
       "id": "lib_types_episode",
-      "community": 1,
+      "community": 2,
       "norm_label": "episode"
     },
     {
@@ -1327,10 +1372,19 @@
       "norm_label": "stack"
     },
     {
+      "label": "Design Assets",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L28",
+      "id": "podcast_summariser_demo_readme_design_assets",
+      "community": 6,
+      "norm_label": "design assets"
+    },
+    {
       "label": "Environment",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L27",
+      "source_location": "L39",
       "id": "podcast_summariser_demo_readme_environment",
       "community": 6,
       "norm_label": "environment"
@@ -1339,7 +1393,7 @@
       "label": "code:bash (SPEECHMATICS_API_KEY=)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L31",
+      "source_location": "L43",
       "id": "podcast_summariser_demo_readme_codeblock_1",
       "community": 6,
       "norm_label": "code:bash (speechmatics_api_key=)"
@@ -1348,7 +1402,7 @@
       "label": "Local Development",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L42",
+      "source_location": "L54",
       "id": "podcast_summariser_demo_readme_local_development",
       "community": 6,
       "norm_label": "local development"
@@ -1357,7 +1411,7 @@
       "label": "code:bash (pnpm install)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L44",
+      "source_location": "L56",
       "id": "podcast_summariser_demo_readme_codeblock_2",
       "community": 6,
       "norm_label": "code:bash (pnpm install)"
@@ -1366,7 +1420,7 @@
       "label": "Smoke Test",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L55",
+      "source_location": "L67",
       "id": "podcast_summariser_demo_readme_smoke_test",
       "community": 6,
       "norm_label": "smoke test"
@@ -1381,49 +1435,148 @@
       "norm_label": "design.md"
     },
     {
+      "label": "Podcast Summariser Design System",
+      "file_type": "document",
+      "source_file": "design.md",
+      "source_location": "L1",
+      "id": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "community": 12,
+      "norm_label": "podcast summariser design system"
+    },
+    {
+      "label": "Intent",
+      "file_type": "document",
+      "source_file": "design.md",
+      "source_location": "L3",
+      "id": "podcast_summariser_demo_design_intent",
+      "community": 12,
+      "norm_label": "intent"
+    },
+    {
+      "label": "Material 3 Expressive Rules",
+      "file_type": "document",
+      "source_file": "design.md",
+      "source_location": "L10",
+      "id": "podcast_summariser_demo_design_material_3_expressive_rules",
+      "community": 12,
+      "norm_label": "material 3 expressive rules"
+    },
+    {
+      "label": "Palette",
+      "file_type": "document",
+      "source_file": "design.md",
+      "source_location": "L20",
+      "id": "podcast_summariser_demo_design_palette",
+      "community": 12,
+      "norm_label": "palette"
+    },
+    {
+      "label": "Typography",
+      "file_type": "document",
+      "source_file": "design.md",
+      "source_location": "L36",
+      "id": "podcast_summariser_demo_design_typography",
+      "community": 12,
+      "norm_label": "typography"
+    },
+    {
+      "label": "Shape & Components",
+      "file_type": "document",
+      "source_file": "design.md",
+      "source_location": "L43",
+      "id": "podcast_summariser_demo_design_shape_components",
+      "community": 12,
+      "norm_label": "shape & components"
+    },
+    {
+      "label": "Generated Assets",
+      "file_type": "document",
+      "source_file": "design.md",
+      "source_location": "L52",
+      "id": "podcast_summariser_demo_design_generated_assets",
+      "community": 12,
+      "norm_label": "generated assets"
+    },
+    {
+      "label": "Responsive Behavior",
+      "file_type": "document",
+      "source_file": "design.md",
+      "source_location": "L62",
+      "id": "podcast_summariser_demo_design_responsive_behavior",
+      "community": 12,
+      "norm_label": "responsive behavior"
+    },
+    {
+      "label": "Accessibility",
+      "file_type": "document",
+      "source_file": "design.md",
+      "source_location": "L71",
+      "id": "podcast_summariser_demo_design_accessibility",
+      "community": 12,
+      "norm_label": "accessibility"
+    },
+    {
+      "label": "QA Checklist",
+      "file_type": "document",
+      "source_file": "design.md",
+      "source_location": "L80",
+      "id": "podcast_summariser_demo_design_qa_checklist",
+      "community": 12,
+      "norm_label": "qa checklist"
+    },
+    {
+      "label": "Stat()",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L112",
+      "community": 0,
+      "norm_label": "stat()",
+      "id": "app_page_stat"
+    },
+    {
       "label": "Podcast Summariser Design Notes",
       "file_type": "document",
       "source_file": "design.md",
       "source_location": "L1",
-      "id": "podcast_summariser_demo_design_podcast_summariser_design_notes",
       "community": 12,
-      "norm_label": "podcast summariser design notes"
+      "norm_label": "podcast summariser design notes",
+      "id": "podcast_summariser_demo_design_podcast_summariser_design_notes"
     },
     {
       "label": "Direction",
       "file_type": "document",
       "source_file": "design.md",
       "source_location": "L3",
-      "id": "podcast_summariser_demo_design_direction",
       "community": 12,
-      "norm_label": "direction"
+      "norm_label": "direction",
+      "id": "podcast_summariser_demo_design_direction"
     },
     {
       "label": "Layout",
       "file_type": "document",
       "source_file": "design.md",
       "source_location": "L9",
-      "id": "podcast_summariser_demo_design_layout",
       "community": 12,
-      "norm_label": "layout"
+      "norm_label": "layout",
+      "id": "podcast_summariser_demo_design_layout"
     },
     {
       "label": "Visual System",
       "file_type": "document",
       "source_file": "design.md",
       "source_location": "L17",
-      "id": "podcast_summariser_demo_design_visual_system",
       "community": 12,
-      "norm_label": "visual system"
+      "norm_label": "visual system",
+      "id": "podcast_summariser_demo_design_visual_system"
     },
     {
       "label": "Interaction",
       "file_type": "document",
       "source_file": "design.md",
       "source_location": "L26",
-      "id": "podcast_summariser_demo_design_interaction",
       "community": 12,
-      "norm_label": "interaction"
+      "norm_label": "interaction",
+      "id": "podcast_summariser_demo_design_interaction"
     }
   ],
   "links": [
@@ -1433,9 +1586,9 @@
       "source_file": "postcss.config.mjs",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "postcss_config_mjs",
-      "target": "podcast_summariser_demo_postcss_config_config",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_postcss_config_config"
     },
     {
       "relation": "contains",
@@ -1443,9 +1596,9 @@
       "source_file": "next.config.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "next_config_ts",
-      "target": "podcast_summariser_demo_next_config_nextconfig",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_next_config_nextconfig"
     },
     {
       "relation": "imports_from",
@@ -1454,9 +1607,9 @@
       "source_file": "app/layout.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_layout_tsx",
-      "target": "components_theme_provider_tsx",
-      "confidence_score": 1.0
+      "target": "components_theme_provider_tsx"
     },
     {
       "relation": "imports",
@@ -1465,9 +1618,9 @@
       "source_file": "app/layout.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_layout_tsx",
-      "target": "components_theme_provider_themeprovider",
-      "confidence_score": 1.0
+      "target": "components_theme_provider_themeprovider"
     },
     {
       "relation": "contains",
@@ -1475,9 +1628,9 @@
       "source_file": "app/layout.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_layout_tsx",
-      "target": "app_layout_playfair",
-      "confidence_score": 1.0
+      "target": "app_layout_playfair"
     },
     {
       "relation": "contains",
@@ -1485,9 +1638,9 @@
       "source_file": "app/layout.tsx",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_layout_tsx",
-      "target": "app_layout_spacemono",
-      "confidence_score": 1.0
+      "target": "app_layout_spacemono"
     },
     {
       "relation": "contains",
@@ -1495,9 +1648,9 @@
       "source_file": "app/layout.tsx",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_layout_tsx",
-      "target": "app_layout_metadata",
-      "confidence_score": 1.0
+      "target": "app_layout_metadata"
     },
     {
       "relation": "contains",
@@ -1505,9 +1658,9 @@
       "source_file": "app/layout.tsx",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_layout_tsx",
-      "target": "app_layout_rootlayout",
-      "confidence_score": 1.0
+      "target": "app_layout_rootlayout"
     },
     {
       "relation": "imports_from",
@@ -1516,9 +1669,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "components_ui_badge_tsx",
-      "confidence_score": 1.0
+      "target": "components_ui_badge_tsx"
     },
     {
       "relation": "imports",
@@ -1527,9 +1680,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "ui_badge_badge",
-      "confidence_score": 1.0
+      "target": "ui_badge_badge"
     },
     {
       "relation": "imports_from",
@@ -1538,9 +1691,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "components_ui_button_tsx",
-      "confidence_score": 1.0
+      "target": "components_ui_button_tsx"
     },
     {
       "relation": "imports",
@@ -1549,9 +1702,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "ui_button_button",
-      "confidence_score": 1.0
+      "target": "ui_button_button"
     },
     {
       "relation": "imports_from",
@@ -1560,9 +1713,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "lib_types_ts",
-      "confidence_score": 1.0
+      "target": "lib_types_ts"
     },
     {
       "relation": "imports",
@@ -1571,9 +1724,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "lib_types_chapter",
-      "confidence_score": 1.0
+      "target": "lib_types_chapter"
     },
     {
       "relation": "imports",
@@ -1582,9 +1735,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "lib_types_episode",
-      "confidence_score": 1.0
+      "target": "lib_types_episode"
     },
     {
       "relation": "imports",
@@ -1593,9 +1746,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "lib_types_feedresponse",
-      "confidence_score": 1.0
+      "target": "lib_types_feedresponse"
     },
     {
       "relation": "imports",
@@ -1604,9 +1757,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "lib_types_quote",
-      "confidence_score": 1.0
+      "target": "lib_types_quote"
     },
     {
       "relation": "imports",
@@ -1615,9 +1768,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "lib_types_structuredepisode",
-      "confidence_score": 1.0
+      "target": "lib_types_structuredepisode"
     },
     {
       "relation": "imports",
@@ -1626,9 +1779,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "lib_types_transcript",
-      "confidence_score": 1.0
+      "target": "lib_types_transcript"
     },
     {
       "relation": "contains",
@@ -1636,29 +1789,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_quick_feeds",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/page.tsx",
-      "source_location": "L28",
-      "weight": 1.0,
-      "source": "app_page_tsx",
-      "target": "app_page_stage",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/page.tsx",
-      "source_location": "L30",
-      "weight": 1.0,
-      "source": "app_page_tsx",
-      "target": "app_page_transcriptturn",
-      "confidence_score": 1.0
+      "target": "app_page_quick_feeds"
     },
     {
       "relation": "contains",
@@ -1667,8 +1800,48 @@
       "source_location": "L38",
       "weight": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_formatdate",
+      "target": "app_page_textures",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_tile_tones",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_stage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_transcriptturn"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_formatdate"
     },
     {
       "relation": "contains",
@@ -1676,9 +1849,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_formatduration",
-      "confidence_score": 1.0
+      "target": "app_page_formatduration"
     },
     {
       "relation": "contains",
@@ -1686,9 +1859,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_formattimestamp",
-      "confidence_score": 1.0
+      "target": "app_page_formattimestamp"
     },
     {
       "relation": "contains",
@@ -1696,9 +1869,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_estimateseconds",
-      "confidence_score": 1.0
+      "target": "app_page_estimateseconds"
     },
     {
       "relation": "contains",
@@ -1706,9 +1879,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L65",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_sleep",
-      "confidence_score": 1.0
+      "target": "app_page_sleep"
     },
     {
       "relation": "contains",
@@ -1716,9 +1889,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L69",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_toturns",
-      "confidence_score": 1.0
+      "target": "app_page_toturns"
     },
     {
       "relation": "contains",
@@ -1726,9 +1899,9 @@
       "source_file": "app/page.tsx",
       "source_location": "L93",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_quoteimageurl",
-      "confidence_score": 1.0
+      "target": "app_page_quoteimageurl"
     },
     {
       "relation": "contains",
@@ -1736,8 +1909,18 @@
       "source_file": "app/page.tsx",
       "source_location": "L103",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_tweeturl",
+      "target": "app_page_tweeturl"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_stagelabel",
       "confidence_score": 1.0
     },
     {
@@ -1746,18 +1929,38 @@
       "source_file": "app/page.tsx",
       "source_location": "L108",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_sectionlabel",
+      "target": "app_page_sectionlabel"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_metricpill",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/page.tsx",
-      "source_location": "L112",
+      "source_location": "L158",
       "weight": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_stat",
+      "target": "app_page_progressstudio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L218",
+      "weight": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_phonepreview",
       "confidence_score": 1.0
     },
     {
@@ -1766,8 +1969,29 @@
       "source_file": "app/page.tsx",
       "source_location": "L121",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_tsx",
-      "target": "app_page_home",
+      "target": "app_page_home"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L112",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_stat"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L191",
+      "weight": 1.0,
+      "source": "app_page_progressstudio",
+      "target": "app_page_formattimestamp",
       "confidence_score": 1.0
     },
     {
@@ -1777,8 +2001,19 @@
       "source_file": "app/page.tsx",
       "source_location": "L240",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_page_home",
-      "target": "app_page_estimateseconds",
+      "target": "app_page_estimateseconds"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "app_page_progressstudio",
+      "target": "app_page_stagelabel",
       "confidence_score": 1.0
     },
     {
@@ -1788,9 +2023,9 @@
       "source_file": "app/api/feed/route.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_feed_route_ts",
-      "target": "lib_podcast_feed_ts",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_ts"
     },
     {
       "relation": "imports",
@@ -1799,9 +2034,9 @@
       "source_file": "app/api/feed/route.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_feed_route_ts",
-      "target": "lib_podcast_feed_parsepodcastfeed",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_parsepodcastfeed"
     },
     {
       "relation": "contains",
@@ -1809,9 +2044,9 @@
       "source_file": "app/api/feed/route.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_feed_route_ts",
-      "target": "feed_route_bodyschema",
-      "confidence_score": 1.0
+      "target": "feed_route_bodyschema"
     },
     {
       "relation": "contains",
@@ -1819,9 +2054,9 @@
       "source_file": "app/api/feed/route.ts",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_feed_route_ts",
-      "target": "feed_route_validatefeedurl",
-      "confidence_score": 1.0
+      "target": "feed_route_validatefeedurl"
     },
     {
       "relation": "contains",
@@ -1829,9 +2064,9 @@
       "source_file": "app/api/feed/route.ts",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_feed_route_ts",
-      "target": "feed_route_post",
-      "confidence_score": 1.0
+      "target": "feed_route_post"
     },
     {
       "relation": "calls",
@@ -1840,9 +2075,9 @@
       "source_file": "app/api/feed/route.ts",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "feed_route_post",
-      "target": "feed_route_validatefeedurl",
-      "confidence_score": 1.0
+      "target": "feed_route_validatefeedurl"
     },
     {
       "relation": "calls",
@@ -1861,9 +2096,9 @@
       "source_file": "app/api/og/quote/route.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_og_quote_route_tsx",
-      "target": "quote_route_clamp",
-      "confidence_score": 1.0
+      "target": "quote_route_clamp"
     },
     {
       "relation": "contains",
@@ -1871,9 +2106,9 @@
       "source_file": "app/api/og/quote/route.tsx",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_og_quote_route_tsx",
-      "target": "quote_route_get",
-      "confidence_score": 1.0
+      "target": "quote_route_get"
     },
     {
       "relation": "calls",
@@ -1882,9 +2117,9 @@
       "source_file": "app/api/og/quote/route.tsx",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "quote_route_get",
-      "target": "quote_route_clamp",
-      "confidence_score": 1.0
+      "target": "quote_route_clamp"
     },
     {
       "relation": "imports_from",
@@ -1893,9 +2128,9 @@
       "source_file": "app/api/structure/route.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_structure_route_ts",
-      "target": "lib_structure_ts",
-      "confidence_score": 1.0
+      "target": "lib_structure_ts"
     },
     {
       "relation": "imports",
@@ -1904,9 +2139,9 @@
       "source_file": "app/api/structure/route.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_structure_route_ts",
-      "target": "lib_structure_structuretranscript",
-      "confidence_score": 1.0
+      "target": "lib_structure_structuretranscript"
     },
     {
       "relation": "contains",
@@ -1914,9 +2149,9 @@
       "source_file": "app/api/structure/route.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_structure_route_ts",
-      "target": "structure_route_wordschema",
-      "confidence_score": 1.0
+      "target": "structure_route_wordschema"
     },
     {
       "relation": "contains",
@@ -1924,9 +2159,9 @@
       "source_file": "app/api/structure/route.ts",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_structure_route_ts",
-      "target": "structure_route_bodyschema",
-      "confidence_score": 1.0
+      "target": "structure_route_bodyschema"
     },
     {
       "relation": "contains",
@@ -1934,9 +2169,9 @@
       "source_file": "app/api/structure/route.ts",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_structure_route_ts",
-      "target": "structure_route_post",
-      "confidence_score": 1.0
+      "target": "structure_route_post"
     },
     {
       "relation": "calls",
@@ -1956,9 +2191,9 @@
       "source_file": "app/api/transcribe/route.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_transcribe_route_ts",
-      "target": "lib_speechmatics_ts",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_ts"
     },
     {
       "relation": "imports",
@@ -1967,9 +2202,9 @@
       "source_file": "app/api/transcribe/route.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_transcribe_route_ts",
-      "target": "lib_speechmatics_submitspeechmaticsjob",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_submitspeechmaticsjob"
     },
     {
       "relation": "contains",
@@ -1977,9 +2212,9 @@
       "source_file": "app/api/transcribe/route.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_transcribe_route_ts",
-      "target": "transcribe_route_bodyschema",
-      "confidence_score": 1.0
+      "target": "transcribe_route_bodyschema"
     },
     {
       "relation": "contains",
@@ -1987,9 +2222,9 @@
       "source_file": "app/api/transcribe/route.ts",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_transcribe_route_ts",
-      "target": "transcribe_route_post",
-      "confidence_score": 1.0
+      "target": "transcribe_route_post"
     },
     {
       "relation": "calls",
@@ -2009,9 +2244,9 @@
       "source_file": "app/api/transcribe/[jobId]/route.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_transcribe_jobid_route_ts",
-      "target": "lib_speechmatics_ts",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_ts"
     },
     {
       "relation": "imports",
@@ -2020,9 +2255,9 @@
       "source_file": "app/api/transcribe/[jobId]/route.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_transcribe_jobid_route_ts",
-      "target": "lib_speechmatics_getspeechmaticsjob",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_getspeechmaticsjob"
     },
     {
       "relation": "imports",
@@ -2031,9 +2266,9 @@
       "source_file": "app/api/transcribe/[jobId]/route.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_transcribe_jobid_route_ts",
-      "target": "lib_speechmatics_getspeechmaticstranscript",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_getspeechmaticstranscript"
     },
     {
       "relation": "contains",
@@ -2041,9 +2276,9 @@
       "source_file": "app/api/transcribe/[jobId]/route.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_transcribe_jobid_route_ts",
-      "target": "jobid_route_routecontext",
-      "confidence_score": 1.0
+      "target": "jobid_route_routecontext"
     },
     {
       "relation": "contains",
@@ -2051,9 +2286,9 @@
       "source_file": "app/api/transcribe/[jobId]/route.ts",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_api_transcribe_jobid_route_ts",
-      "target": "jobid_route_get",
-      "confidence_score": 1.0
+      "target": "jobid_route_get"
     },
     {
       "relation": "calls",
@@ -2083,9 +2318,9 @@
       "source_file": "components/theme-provider.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_theme_provider_tsx",
-      "target": "components_theme_provider_themeprovider",
-      "confidence_score": 1.0
+      "target": "components_theme_provider_themeprovider"
     },
     {
       "relation": "imports_from",
@@ -2094,9 +2329,9 @@
       "source_file": "components/theme-toggle.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_theme_toggle_tsx",
-      "target": "components_ui_button_tsx",
-      "confidence_score": 1.0
+      "target": "components_ui_button_tsx"
     },
     {
       "relation": "imports",
@@ -2105,9 +2340,9 @@
       "source_file": "components/theme-toggle.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_theme_toggle_tsx",
-      "target": "ui_button_button",
-      "confidence_score": 1.0
+      "target": "ui_button_button"
     },
     {
       "relation": "contains",
@@ -2115,9 +2350,9 @@
       "source_file": "components/theme-toggle.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_theme_toggle_tsx",
-      "target": "components_theme_toggle_themetoggle",
-      "confidence_score": 1.0
+      "target": "components_theme_toggle_themetoggle"
     },
     {
       "relation": "imports_from",
@@ -2126,9 +2361,9 @@
       "source_file": "components/ui/tabs.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_tabs_tsx",
-      "target": "lib_utils_ts",
-      "confidence_score": 1.0
+      "target": "lib_utils_ts"
     },
     {
       "relation": "imports",
@@ -2137,9 +2372,9 @@
       "source_file": "components/ui/tabs.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_tabs_tsx",
-      "target": "lib_utils_cn",
-      "confidence_score": 1.0
+      "target": "lib_utils_cn"
     },
     {
       "relation": "contains",
@@ -2147,9 +2382,9 @@
       "source_file": "components/ui/tabs.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_tabs_tsx",
-      "target": "ui_tabs_tabs",
-      "confidence_score": 1.0
+      "target": "ui_tabs_tabs"
     },
     {
       "relation": "contains",
@@ -2157,9 +2392,9 @@
       "source_file": "components/ui/tabs.tsx",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_tabs_tsx",
-      "target": "ui_tabs_tabslistvariants",
-      "confidence_score": 1.0
+      "target": "ui_tabs_tabslistvariants"
     },
     {
       "relation": "contains",
@@ -2167,9 +2402,9 @@
       "source_file": "components/ui/tabs.tsx",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_tabs_tsx",
-      "target": "ui_tabs_tabslist",
-      "confidence_score": 1.0
+      "target": "ui_tabs_tabslist"
     },
     {
       "relation": "contains",
@@ -2177,9 +2412,9 @@
       "source_file": "components/ui/tabs.tsx",
       "source_location": "L56",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_tabs_tsx",
-      "target": "ui_tabs_tabstrigger",
-      "confidence_score": 1.0
+      "target": "ui_tabs_tabstrigger"
     },
     {
       "relation": "contains",
@@ -2187,9 +2422,9 @@
       "source_file": "components/ui/tabs.tsx",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_tabs_tsx",
-      "target": "ui_tabs_tabscontent",
-      "confidence_score": 1.0
+      "target": "ui_tabs_tabscontent"
     },
     {
       "relation": "calls",
@@ -2209,9 +2444,9 @@
       "source_file": "components/ui/tabs.tsx",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ui_tabs_tabslist",
-      "target": "ui_tabs_tabslistvariants",
-      "confidence_score": 1.0
+      "target": "ui_tabs_tabslistvariants"
     },
     {
       "relation": "calls",
@@ -2253,9 +2488,9 @@
       "source_file": "components/ui/card.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_card_tsx",
-      "target": "lib_utils_ts",
-      "confidence_score": 1.0
+      "target": "lib_utils_ts"
     },
     {
       "relation": "imports",
@@ -2264,9 +2499,9 @@
       "source_file": "components/ui/card.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_card_tsx",
-      "target": "lib_utils_cn",
-      "confidence_score": 1.0
+      "target": "lib_utils_cn"
     },
     {
       "relation": "contains",
@@ -2274,9 +2509,9 @@
       "source_file": "components/ui/card.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_card_tsx",
-      "target": "ui_card_card",
-      "confidence_score": 1.0
+      "target": "ui_card_card"
     },
     {
       "relation": "contains",
@@ -2284,9 +2519,9 @@
       "source_file": "components/ui/card.tsx",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_card_tsx",
-      "target": "ui_card_cardheader",
-      "confidence_score": 1.0
+      "target": "ui_card_cardheader"
     },
     {
       "relation": "contains",
@@ -2294,9 +2529,9 @@
       "source_file": "components/ui/card.tsx",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_card_tsx",
-      "target": "ui_card_cardtitle",
-      "confidence_score": 1.0
+      "target": "ui_card_cardtitle"
     },
     {
       "relation": "contains",
@@ -2304,9 +2539,9 @@
       "source_file": "components/ui/card.tsx",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_card_tsx",
-      "target": "ui_card_carddescription",
-      "confidence_score": 1.0
+      "target": "ui_card_carddescription"
     },
     {
       "relation": "contains",
@@ -2314,9 +2549,9 @@
       "source_file": "components/ui/card.tsx",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_card_tsx",
-      "target": "ui_card_cardaction",
-      "confidence_score": 1.0
+      "target": "ui_card_cardaction"
     },
     {
       "relation": "contains",
@@ -2324,9 +2559,9 @@
       "source_file": "components/ui/card.tsx",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_card_tsx",
-      "target": "ui_card_cardcontent",
-      "confidence_score": 1.0
+      "target": "ui_card_cardcontent"
     },
     {
       "relation": "contains",
@@ -2334,9 +2569,9 @@
       "source_file": "components/ui/card.tsx",
       "source_location": "L82",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_card_tsx",
-      "target": "ui_card_cardfooter",
-      "confidence_score": 1.0
+      "target": "ui_card_cardfooter"
     },
     {
       "relation": "calls",
@@ -2422,9 +2657,9 @@
       "source_file": "components/ui/popover.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_popover_tsx",
-      "target": "lib_utils_ts",
-      "confidence_score": 1.0
+      "target": "lib_utils_ts"
     },
     {
       "relation": "imports",
@@ -2433,9 +2668,9 @@
       "source_file": "components/ui/popover.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_popover_tsx",
-      "target": "lib_utils_cn",
-      "confidence_score": 1.0
+      "target": "lib_utils_cn"
     },
     {
       "relation": "contains",
@@ -2443,9 +2678,9 @@
       "source_file": "components/ui/popover.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_popover_tsx",
-      "target": "ui_popover_popover",
-      "confidence_score": 1.0
+      "target": "ui_popover_popover"
     },
     {
       "relation": "contains",
@@ -2453,9 +2688,9 @@
       "source_file": "components/ui/popover.tsx",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_popover_tsx",
-      "target": "ui_popover_popovertrigger",
-      "confidence_score": 1.0
+      "target": "ui_popover_popovertrigger"
     },
     {
       "relation": "contains",
@@ -2463,9 +2698,9 @@
       "source_file": "components/ui/popover.tsx",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_popover_tsx",
-      "target": "ui_popover_popovercontent",
-      "confidence_score": 1.0
+      "target": "ui_popover_popovercontent"
     },
     {
       "relation": "contains",
@@ -2473,9 +2708,9 @@
       "source_file": "components/ui/popover.tsx",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_popover_tsx",
-      "target": "ui_popover_popoverheader",
-      "confidence_score": 1.0
+      "target": "ui_popover_popoverheader"
     },
     {
       "relation": "contains",
@@ -2483,9 +2718,9 @@
       "source_file": "components/ui/popover.tsx",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_popover_tsx",
-      "target": "ui_popover_popovertitle",
-      "confidence_score": 1.0
+      "target": "ui_popover_popovertitle"
     },
     {
       "relation": "contains",
@@ -2493,9 +2728,9 @@
       "source_file": "components/ui/popover.tsx",
       "source_location": "L70",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_popover_tsx",
-      "target": "ui_popover_popoverdescription",
-      "confidence_score": 1.0
+      "target": "ui_popover_popoverdescription"
     },
     {
       "relation": "calls",
@@ -2548,9 +2783,9 @@
       "source_file": "components/ui/progress.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_progress_tsx",
-      "target": "lib_utils_ts",
-      "confidence_score": 1.0
+      "target": "lib_utils_ts"
     },
     {
       "relation": "imports",
@@ -2559,9 +2794,9 @@
       "source_file": "components/ui/progress.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_progress_tsx",
-      "target": "lib_utils_cn",
-      "confidence_score": 1.0
+      "target": "lib_utils_cn"
     },
     {
       "relation": "contains",
@@ -2569,9 +2804,9 @@
       "source_file": "components/ui/progress.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_progress_tsx",
-      "target": "ui_progress_progress",
-      "confidence_score": 1.0
+      "target": "ui_progress_progress"
     },
     {
       "relation": "contains",
@@ -2579,9 +2814,9 @@
       "source_file": "components/ui/progress.tsx",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_progress_tsx",
-      "target": "ui_progress_progresstrack",
-      "confidence_score": 1.0
+      "target": "ui_progress_progresstrack"
     },
     {
       "relation": "contains",
@@ -2589,9 +2824,9 @@
       "source_file": "components/ui/progress.tsx",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_progress_tsx",
-      "target": "ui_progress_progressindicator",
-      "confidence_score": 1.0
+      "target": "ui_progress_progressindicator"
     },
     {
       "relation": "contains",
@@ -2599,9 +2834,9 @@
       "source_file": "components/ui/progress.tsx",
       "source_location": "L54",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_progress_tsx",
-      "target": "ui_progress_progresslabel",
-      "confidence_score": 1.0
+      "target": "ui_progress_progresslabel"
     },
     {
       "relation": "contains",
@@ -2609,9 +2844,9 @@
       "source_file": "components/ui/progress.tsx",
       "source_location": "L64",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_progress_tsx",
-      "target": "ui_progress_progressvalue",
-      "confidence_score": 1.0
+      "target": "ui_progress_progressvalue"
     },
     {
       "relation": "calls",
@@ -2675,9 +2910,9 @@
       "source_file": "components/ui/scroll-area.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_scroll_area_tsx",
-      "target": "lib_utils_ts",
-      "confidence_score": 1.0
+      "target": "lib_utils_ts"
     },
     {
       "relation": "imports",
@@ -2686,9 +2921,9 @@
       "source_file": "components/ui/scroll-area.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_scroll_area_tsx",
-      "target": "lib_utils_cn",
-      "confidence_score": 1.0
+      "target": "lib_utils_cn"
     },
     {
       "relation": "contains",
@@ -2696,9 +2931,9 @@
       "source_file": "components/ui/scroll-area.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_scroll_area_tsx",
-      "target": "ui_scroll_area_scrollarea",
-      "confidence_score": 1.0
+      "target": "ui_scroll_area_scrollarea"
     },
     {
       "relation": "contains",
@@ -2706,9 +2941,9 @@
       "source_file": "components/ui/scroll-area.tsx",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_scroll_area_tsx",
-      "target": "ui_scroll_area_scrollbar",
-      "confidence_score": 1.0
+      "target": "ui_scroll_area_scrollbar"
     },
     {
       "relation": "calls",
@@ -2739,9 +2974,9 @@
       "source_file": "components/ui/badge.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_badge_tsx",
-      "target": "lib_utils_ts",
-      "confidence_score": 1.0
+      "target": "lib_utils_ts"
     },
     {
       "relation": "imports",
@@ -2750,9 +2985,9 @@
       "source_file": "components/ui/badge.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_badge_tsx",
-      "target": "lib_utils_cn",
-      "confidence_score": 1.0
+      "target": "lib_utils_cn"
     },
     {
       "relation": "contains",
@@ -2760,9 +2995,9 @@
       "source_file": "components/ui/badge.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_badge_tsx",
-      "target": "ui_badge_badgevariants",
-      "confidence_score": 1.0
+      "target": "ui_badge_badgevariants"
     },
     {
       "relation": "contains",
@@ -2770,9 +3005,9 @@
       "source_file": "components/ui/badge.tsx",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_badge_tsx",
-      "target": "ui_badge_badge",
-      "confidence_score": 1.0
+      "target": "ui_badge_badge"
     },
     {
       "relation": "calls",
@@ -2781,9 +3016,9 @@
       "source_file": "components/ui/badge.tsx",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ui_badge_badge",
-      "target": "ui_badge_badgevariants",
-      "confidence_score": 1.0
+      "target": "ui_badge_badgevariants"
     },
     {
       "relation": "calls",
@@ -2803,9 +3038,9 @@
       "source_file": "components/ui/button.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_button_tsx",
-      "target": "lib_utils_ts",
-      "confidence_score": 1.0
+      "target": "lib_utils_ts"
     },
     {
       "relation": "imports",
@@ -2814,9 +3049,9 @@
       "source_file": "components/ui/button.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_button_tsx",
-      "target": "lib_utils_cn",
-      "confidence_score": 1.0
+      "target": "lib_utils_cn"
     },
     {
       "relation": "contains",
@@ -2824,9 +3059,9 @@
       "source_file": "components/ui/button.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_button_tsx",
-      "target": "ui_button_buttonvariants",
-      "confidence_score": 1.0
+      "target": "ui_button_buttonvariants"
     },
     {
       "relation": "contains",
@@ -2834,9 +3069,9 @@
       "source_file": "components/ui/button.tsx",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_button_tsx",
-      "target": "ui_button_button",
-      "confidence_score": 1.0
+      "target": "ui_button_button"
     },
     {
       "relation": "calls",
@@ -2845,9 +3080,9 @@
       "source_file": "components/ui/button.tsx",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ui_button_button",
-      "target": "ui_button_buttonvariants",
-      "confidence_score": 1.0
+      "target": "ui_button_buttonvariants"
     },
     {
       "relation": "calls",
@@ -2867,9 +3102,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "lib_utils_ts",
-      "confidence_score": 1.0
+      "target": "lib_utils_ts"
     },
     {
       "relation": "imports",
@@ -2878,9 +3113,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "lib_utils_cn",
-      "confidence_score": 1.0
+      "target": "lib_utils_cn"
     },
     {
       "relation": "contains",
@@ -2888,9 +3123,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "ui_select_selectgroup",
-      "confidence_score": 1.0
+      "target": "ui_select_selectgroup"
     },
     {
       "relation": "contains",
@@ -2898,9 +3133,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "ui_select_selectvalue",
-      "confidence_score": 1.0
+      "target": "ui_select_selectvalue"
     },
     {
       "relation": "contains",
@@ -2908,9 +3143,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "ui_select_selecttrigger",
-      "confidence_score": 1.0
+      "target": "ui_select_selecttrigger"
     },
     {
       "relation": "contains",
@@ -2918,9 +3153,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "ui_select_selectcontent",
-      "confidence_score": 1.0
+      "target": "ui_select_selectcontent"
     },
     {
       "relation": "contains",
@@ -2928,9 +3163,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L98",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "ui_select_selectlabel",
-      "confidence_score": 1.0
+      "target": "ui_select_selectlabel"
     },
     {
       "relation": "contains",
@@ -2938,9 +3173,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L111",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "ui_select_selectitem",
-      "confidence_score": 1.0
+      "target": "ui_select_selectitem"
     },
     {
       "relation": "contains",
@@ -2948,9 +3183,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L139",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "ui_select_selectseparator",
-      "confidence_score": 1.0
+      "target": "ui_select_selectseparator"
     },
     {
       "relation": "contains",
@@ -2958,9 +3193,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L152",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "ui_select_selectscrollupbutton",
-      "confidence_score": 1.0
+      "target": "ui_select_selectscrollupbutton"
     },
     {
       "relation": "contains",
@@ -2968,9 +3203,9 @@
       "source_file": "components/ui/select.tsx",
       "source_location": "L171",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_select_tsx",
-      "target": "ui_select_selectscrolldownbutton",
-      "confidence_score": 1.0
+      "target": "ui_select_selectscrolldownbutton"
     },
     {
       "relation": "calls",
@@ -3078,9 +3313,9 @@
       "source_file": "components/ui/input.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_input_tsx",
-      "target": "lib_utils_ts",
-      "confidence_score": 1.0
+      "target": "lib_utils_ts"
     },
     {
       "relation": "imports",
@@ -3089,9 +3324,9 @@
       "source_file": "components/ui/input.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_input_tsx",
-      "target": "lib_utils_cn",
-      "confidence_score": 1.0
+      "target": "lib_utils_cn"
     },
     {
       "relation": "contains",
@@ -3099,9 +3334,9 @@
       "source_file": "components/ui/input.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_ui_input_tsx",
-      "target": "ui_input_input",
-      "confidence_score": 1.0
+      "target": "ui_input_input"
     },
     {
       "relation": "calls",
@@ -3121,9 +3356,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_types_ts",
-      "confidence_score": 1.0
+      "target": "lib_types_ts"
     },
     {
       "relation": "imports",
@@ -3132,9 +3367,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_types_chapter",
-      "confidence_score": 1.0
+      "target": "lib_types_chapter"
     },
     {
       "relation": "imports",
@@ -3143,9 +3378,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_types_quote",
-      "confidence_score": 1.0
+      "target": "lib_types_quote"
     },
     {
       "relation": "imports",
@@ -3154,9 +3389,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_types_structuredepisode",
-      "confidence_score": 1.0
+      "target": "lib_types_structuredepisode"
     },
     {
       "relation": "imports",
@@ -3165,9 +3400,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_types_transcriptword",
-      "confidence_score": 1.0
+      "target": "lib_types_transcriptword"
     },
     {
       "relation": "contains",
@@ -3175,9 +3410,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_structure_formattime",
-      "confidence_score": 1.0
+      "target": "lib_structure_formattime"
     },
     {
       "relation": "contains",
@@ -3185,9 +3420,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_structure_stripjsonfences",
-      "confidence_score": 1.0
+      "target": "lib_structure_stripjsonfences"
     },
     {
       "relation": "contains",
@@ -3195,9 +3430,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_structure_toturns",
-      "confidence_score": 1.0
+      "target": "lib_structure_toturns"
     },
     {
       "relation": "contains",
@@ -3205,9 +3440,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L48",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_structure_transcriptforstructureprompt",
-      "confidence_score": 1.0
+      "target": "lib_structure_transcriptforstructureprompt"
     },
     {
       "relation": "contains",
@@ -3215,9 +3450,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_structure_cleanchapter",
-      "confidence_score": 1.0
+      "target": "lib_structure_cleanchapter"
     },
     {
       "relation": "contains",
@@ -3225,9 +3460,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_structure_cleanquote",
-      "confidence_score": 1.0
+      "target": "lib_structure_cleanquote"
     },
     {
       "relation": "contains",
@@ -3235,9 +3470,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L82",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_structure_normalizestructure",
-      "confidence_score": 1.0
+      "target": "lib_structure_normalizestructure"
     },
     {
       "relation": "contains",
@@ -3245,9 +3480,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L102",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_ts",
-      "target": "lib_structure_structuretranscript",
-      "confidence_score": 1.0
+      "target": "lib_structure_structuretranscript"
     },
     {
       "relation": "calls",
@@ -3256,9 +3491,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L152",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_structuretranscript",
-      "target": "lib_structure_stripjsonfences",
-      "confidence_score": 1.0
+      "target": "lib_structure_stripjsonfences"
     },
     {
       "relation": "calls",
@@ -3267,9 +3502,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_transcriptforstructureprompt",
-      "target": "lib_structure_toturns",
-      "confidence_score": 1.0
+      "target": "lib_structure_toturns"
     },
     {
       "relation": "calls",
@@ -3278,9 +3513,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L114",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_structuretranscript",
-      "target": "lib_structure_transcriptforstructureprompt",
-      "confidence_score": 1.0
+      "target": "lib_structure_transcriptforstructureprompt"
     },
     {
       "relation": "calls",
@@ -3289,9 +3524,9 @@
       "source_file": "lib/structure.ts",
       "source_location": "L152",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_structure_structuretranscript",
-      "target": "lib_structure_normalizestructure",
-      "confidence_score": 1.0
+      "target": "lib_structure_normalizestructure"
     },
     {
       "relation": "contains",
@@ -3299,9 +3534,9 @@
       "source_file": "lib/utils.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_ts",
-      "target": "lib_utils_cn",
-      "confidence_score": 1.0
+      "target": "lib_utils_cn"
     },
     {
       "relation": "contains",
@@ -3309,9 +3544,9 @@
       "source_file": "lib/chunk.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_chunk_ts",
-      "target": "lib_chunk_textchunk",
-      "confidence_score": 1.0
+      "target": "lib_chunk_textchunk"
     },
     {
       "relation": "contains",
@@ -3319,9 +3554,9 @@
       "source_file": "lib/chunk.ts",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_chunk_ts",
-      "target": "lib_chunk_splitparagraphs",
-      "confidence_score": 1.0
+      "target": "lib_chunk_splitparagraphs"
     },
     {
       "relation": "contains",
@@ -3329,9 +3564,9 @@
       "source_file": "lib/chunk.ts",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_chunk_ts",
-      "target": "lib_chunk_splitsentences",
-      "confidence_score": 1.0
+      "target": "lib_chunk_splitsentences"
     },
     {
       "relation": "contains",
@@ -3339,9 +3574,9 @@
       "source_file": "lib/chunk.ts",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_chunk_ts",
-      "target": "lib_chunk_chunktext",
-      "confidence_score": 1.0
+      "target": "lib_chunk_chunktext"
     },
     {
       "relation": "calls",
@@ -3350,9 +3585,9 @@
       "source_file": "lib/chunk.ts",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_chunk_chunktext",
-      "target": "lib_chunk_splitparagraphs",
-      "confidence_score": 1.0
+      "target": "lib_chunk_splitparagraphs"
     },
     {
       "relation": "calls",
@@ -3361,9 +3596,9 @@
       "source_file": "lib/chunk.ts",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_chunk_chunktext",
-      "target": "lib_chunk_splitsentences",
-      "confidence_score": 1.0
+      "target": "lib_chunk_splitsentences"
     },
     {
       "relation": "contains",
@@ -3371,9 +3606,9 @@
       "source_file": "lib/types.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_ts",
-      "target": "lib_types_episode",
-      "confidence_score": 1.0
+      "target": "lib_types_episode"
     },
     {
       "relation": "contains",
@@ -3381,9 +3616,9 @@
       "source_file": "lib/types.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_ts",
-      "target": "lib_types_feedresponse",
-      "confidence_score": 1.0
+      "target": "lib_types_feedresponse"
     },
     {
       "relation": "contains",
@@ -3391,9 +3626,9 @@
       "source_file": "lib/types.ts",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_ts",
-      "target": "lib_types_transcriptword",
-      "confidence_score": 1.0
+      "target": "lib_types_transcriptword"
     },
     {
       "relation": "contains",
@@ -3401,9 +3636,9 @@
       "source_file": "lib/types.ts",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_ts",
-      "target": "lib_types_transcript",
-      "confidence_score": 1.0
+      "target": "lib_types_transcript"
     },
     {
       "relation": "contains",
@@ -3411,9 +3646,9 @@
       "source_file": "lib/types.ts",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_ts",
-      "target": "lib_types_chapter",
-      "confidence_score": 1.0
+      "target": "lib_types_chapter"
     },
     {
       "relation": "contains",
@@ -3421,9 +3656,9 @@
       "source_file": "lib/types.ts",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_ts",
-      "target": "lib_types_quote",
-      "confidence_score": 1.0
+      "target": "lib_types_quote"
     },
     {
       "relation": "contains",
@@ -3431,9 +3666,9 @@
       "source_file": "lib/types.ts",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_ts",
-      "target": "lib_types_structuredepisode",
-      "confidence_score": 1.0
+      "target": "lib_types_structuredepisode"
     },
     {
       "relation": "imports_from",
@@ -3442,9 +3677,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_types_ts",
-      "confidence_score": 1.0
+      "target": "lib_types_ts"
     },
     {
       "relation": "imports_from",
@@ -3453,9 +3688,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_types_ts",
-      "confidence_score": 1.0
+      "target": "lib_types_ts"
     },
     {
       "relation": "imports",
@@ -3464,9 +3699,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_types_episode",
-      "confidence_score": 1.0
+      "target": "lib_types_episode"
     },
     {
       "relation": "imports",
@@ -3475,9 +3710,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_types_feedresponse",
-      "confidence_score": 1.0
+      "target": "lib_types_feedresponse"
     },
     {
       "relation": "imports",
@@ -3486,9 +3721,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_types_transcriptword",
-      "confidence_score": 1.0
+      "target": "lib_types_transcriptword"
     },
     {
       "relation": "imports",
@@ -3497,9 +3732,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_types_transcript",
-      "confidence_score": 1.0
+      "target": "lib_types_transcript"
     },
     {
       "relation": "contains",
@@ -3507,9 +3742,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_parser",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_parser"
     },
     {
       "relation": "contains",
@@ -3517,9 +3752,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_asarray",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_asarray"
     },
     {
       "relation": "contains",
@@ -3527,9 +3762,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_textvalue",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_textvalue"
     },
     {
       "relation": "contains",
@@ -3537,9 +3772,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_striphtml",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_striphtml"
     },
     {
       "relation": "contains",
@@ -3547,9 +3782,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_attr",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_attr"
     },
     {
       "relation": "contains",
@@ -3557,9 +3792,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_firststring",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_firststring"
     },
     {
       "relation": "contains",
@@ -3567,9 +3802,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_parsedurationsec",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_parsedurationsec"
     },
     {
       "relation": "contains",
@@ -3577,9 +3812,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_parsedate",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_parsedate"
     },
     {
       "relation": "contains",
@@ -3587,9 +3822,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_idforepisode",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_idforepisode"
     },
     {
       "relation": "contains",
@@ -3597,9 +3832,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L71",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_findaudiourl",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_findaudiourl"
     },
     {
       "relation": "contains",
@@ -3607,9 +3842,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L84",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_feedimage",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_feedimage"
     },
     {
       "relation": "contains",
@@ -3617,9 +3852,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L89",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_ts",
-      "target": "lib_podcast_feed_parsepodcastfeed",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_parsepodcastfeed"
     },
     {
       "relation": "calls",
@@ -3628,9 +3863,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_findaudiourl",
-      "target": "lib_podcast_feed_asarray",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_asarray"
     },
     {
       "relation": "calls",
@@ -3639,9 +3874,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L96",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_parsepodcastfeed",
-      "target": "lib_podcast_feed_asarray",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_asarray"
     },
     {
       "relation": "calls",
@@ -3650,9 +3885,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_attr",
-      "target": "lib_podcast_feed_textvalue",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_textvalue"
     },
     {
       "relation": "calls",
@@ -3661,9 +3896,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_firststring",
-      "target": "lib_podcast_feed_textvalue",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_textvalue"
     },
     {
       "relation": "calls",
@@ -3672,9 +3907,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_parsedurationsec",
-      "target": "lib_podcast_feed_textvalue",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_textvalue"
     },
     {
       "relation": "calls",
@@ -3683,9 +3918,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L61",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_parsedate",
-      "target": "lib_podcast_feed_textvalue",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_textvalue"
     },
     {
       "relation": "calls",
@@ -3694,9 +3929,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L121",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_parsepodcastfeed",
-      "target": "lib_podcast_feed_striphtml",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_striphtml"
     },
     {
       "relation": "calls",
@@ -3705,9 +3940,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L74",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_findaudiourl",
-      "target": "lib_podcast_feed_attr",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_attr"
     },
     {
       "relation": "calls",
@@ -3716,9 +3951,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L86",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_feedimage",
-      "target": "lib_podcast_feed_attr",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_attr"
     },
     {
       "relation": "calls",
@@ -3727,9 +3962,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_findaudiourl",
-      "target": "lib_podcast_feed_firststring",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_firststring"
     },
     {
       "relation": "calls",
@@ -3738,9 +3973,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L86",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_feedimage",
-      "target": "lib_podcast_feed_firststring",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_firststring"
     },
     {
       "relation": "calls",
@@ -3749,9 +3984,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L97",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_parsepodcastfeed",
-      "target": "lib_podcast_feed_firststring",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_firststring"
     },
     {
       "relation": "calls",
@@ -3760,9 +3995,9 @@
       "source_file": "lib/podcast-feed.ts",
       "source_location": "L98",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_podcast_feed_parsepodcastfeed",
-      "target": "lib_podcast_feed_feedimage",
-      "confidence_score": 1.0
+      "target": "lib_podcast_feed_feedimage"
     },
     {
       "relation": "contains",
@@ -3770,9 +4005,9 @@
       "source_file": "lib/supabase.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_ts",
-      "target": "lib_supabase_getsupabaseadmin",
-      "confidence_score": 1.0
+      "target": "lib_supabase_getsupabaseadmin"
     },
     {
       "relation": "contains",
@@ -3780,9 +4015,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_speechmatics_speechmaticsalternative",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticsalternative"
     },
     {
       "relation": "contains",
@@ -3790,9 +4025,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_speechmatics_speechmaticsresult",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticsresult"
     },
     {
       "relation": "contains",
@@ -3800,9 +4035,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_speechmatics_speechmaticstranscript",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticstranscript"
     },
     {
       "relation": "contains",
@@ -3810,9 +4045,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_speechmatics_speechmaticsbaseurl",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticsbaseurl"
     },
     {
       "relation": "contains",
@@ -3820,9 +4055,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_speechmatics_speechmaticsheaders",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticsheaders"
     },
     {
       "relation": "contains",
@@ -3830,9 +4065,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_speechmatics_parsespeechmaticsresponse",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_parsespeechmaticsresponse"
     },
     {
       "relation": "contains",
@@ -3840,9 +4075,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_speechmatics_submitspeechmaticsjob",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_submitspeechmaticsjob"
     },
     {
       "relation": "contains",
@@ -3850,9 +4085,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L90",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_speechmatics_getspeechmaticsjob",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_getspeechmaticsjob"
     },
     {
       "relation": "contains",
@@ -3860,9 +4095,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L100",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_speechmatics_getspeechmaticstranscript",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_getspeechmaticstranscript"
     },
     {
       "relation": "contains",
@@ -3870,9 +4105,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L110",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_ts",
-      "target": "lib_speechmatics_normalizespeechmaticstranscript",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_normalizespeechmaticstranscript"
     },
     {
       "relation": "calls",
@@ -3881,9 +4116,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L78",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_submitspeechmaticsjob",
-      "target": "lib_speechmatics_speechmaticsbaseurl",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticsbaseurl"
     },
     {
       "relation": "calls",
@@ -3892,9 +4127,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L91",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_getspeechmaticsjob",
-      "target": "lib_speechmatics_speechmaticsbaseurl",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticsbaseurl"
     },
     {
       "relation": "calls",
@@ -3903,9 +4138,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L101",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_getspeechmaticstranscript",
-      "target": "lib_speechmatics_speechmaticsbaseurl",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticsbaseurl"
     },
     {
       "relation": "calls",
@@ -3914,9 +4149,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_submitspeechmaticsjob",
-      "target": "lib_speechmatics_speechmaticsheaders",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticsheaders"
     },
     {
       "relation": "calls",
@@ -3925,9 +4160,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L92",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_getspeechmaticsjob",
-      "target": "lib_speechmatics_speechmaticsheaders",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticsheaders"
     },
     {
       "relation": "calls",
@@ -3936,9 +4171,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L102",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_getspeechmaticstranscript",
-      "target": "lib_speechmatics_speechmaticsheaders",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_speechmaticsheaders"
     },
     {
       "relation": "calls",
@@ -3947,9 +4182,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L84",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_submitspeechmaticsjob",
-      "target": "lib_speechmatics_parsespeechmaticsresponse",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_parsespeechmaticsresponse"
     },
     {
       "relation": "calls",
@@ -3958,9 +4193,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L96",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_getspeechmaticsjob",
-      "target": "lib_speechmatics_parsespeechmaticsresponse",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_parsespeechmaticsresponse"
     },
     {
       "relation": "calls",
@@ -3969,9 +4204,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L106",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_getspeechmaticstranscript",
-      "target": "lib_speechmatics_parsespeechmaticsresponse",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_parsespeechmaticsresponse"
     },
     {
       "relation": "calls",
@@ -3980,9 +4215,9 @@
       "source_file": "lib/speechmatics.ts",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_speechmatics_getspeechmaticstranscript",
-      "target": "lib_speechmatics_normalizespeechmaticstranscript",
-      "confidence_score": 1.0
+      "target": "lib_speechmatics_normalizespeechmaticstranscript"
     },
     {
       "relation": "contains",
@@ -3990,9 +4225,9 @@
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_md",
-      "target": "podcast_summariser_demo_readme_podcast_summariser_demo",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_readme_podcast_summariser_demo"
     },
     {
       "relation": "contains",
@@ -4000,8 +4235,18 @@
       "source_file": "README.md",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "podcast_summariser_demo_readme_podcast_summariser_demo",
-      "target": "podcast_summariser_demo_readme_stack",
+      "target": "podcast_summariser_demo_readme_stack"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "podcast_summariser_demo_readme_podcast_summariser_demo",
+      "target": "podcast_summariser_demo_readme_design_assets",
       "confidence_score": 1.0
     },
     {
@@ -4010,9 +4255,9 @@
       "source_file": "README.md",
       "source_location": "L27",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "podcast_summariser_demo_readme_podcast_summariser_demo",
-      "target": "podcast_summariser_demo_readme_environment",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_readme_environment"
     },
     {
       "relation": "contains",
@@ -4020,9 +4265,9 @@
       "source_file": "README.md",
       "source_location": "L42",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "podcast_summariser_demo_readme_podcast_summariser_demo",
-      "target": "podcast_summariser_demo_readme_local_development",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_readme_local_development"
     },
     {
       "relation": "contains",
@@ -4030,9 +4275,9 @@
       "source_file": "README.md",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "podcast_summariser_demo_readme_podcast_summariser_demo",
-      "target": "podcast_summariser_demo_readme_smoke_test",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_readme_smoke_test"
     },
     {
       "relation": "contains",
@@ -4040,9 +4285,9 @@
       "source_file": "README.md",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "podcast_summariser_demo_readme_environment",
-      "target": "podcast_summariser_demo_readme_codeblock_1",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_readme_codeblock_1"
     },
     {
       "relation": "contains",
@@ -4050,9 +4295,9 @@
       "source_file": "README.md",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "podcast_summariser_demo_readme_local_development",
-      "target": "podcast_summariser_demo_readme_codeblock_2",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_readme_codeblock_2"
     },
     {
       "relation": "contains",
@@ -4061,7 +4306,107 @@
       "source_location": "L1",
       "weight": 1.0,
       "source": "design_md",
-      "target": "podcast_summariser_demo_design_podcast_summariser_design_notes",
+      "target": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "design_md",
+      "target": "podcast_summariser_demo_design_podcast_summariser_design_notes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "target": "podcast_summariser_demo_design_intent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "design.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "target": "podcast_summariser_demo_design_material_3_expressive_rules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "design.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "target": "podcast_summariser_demo_design_palette",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "design.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "target": "podcast_summariser_demo_design_typography",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "design.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "target": "podcast_summariser_demo_design_shape_components",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "design.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "target": "podcast_summariser_demo_design_generated_assets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "design.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "target": "podcast_summariser_demo_design_responsive_behavior",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "design.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "target": "podcast_summariser_demo_design_accessibility",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "design.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "podcast_summariser_demo_design_podcast_summariser_design_system",
+      "target": "podcast_summariser_demo_design_qa_checklist",
       "confidence_score": 1.0
     },
     {
@@ -4070,9 +4415,9 @@
       "source_file": "design.md",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "podcast_summariser_demo_design_podcast_summariser_design_notes",
-      "target": "podcast_summariser_demo_design_direction",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_design_direction"
     },
     {
       "relation": "contains",
@@ -4080,9 +4425,9 @@
       "source_file": "design.md",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "podcast_summariser_demo_design_podcast_summariser_design_notes",
-      "target": "podcast_summariser_demo_design_layout",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_design_layout"
     },
     {
       "relation": "contains",
@@ -4090,9 +4435,9 @@
       "source_file": "design.md",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "podcast_summariser_demo_design_podcast_summariser_design_notes",
-      "target": "podcast_summariser_demo_design_visual_system",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_design_visual_system"
     },
     {
       "relation": "contains",
@@ -4100,10 +4445,11 @@
       "source_file": "design.md",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "podcast_summariser_demo_design_podcast_summariser_design_notes",
-      "target": "podcast_summariser_demo_design_interaction",
-      "confidence_score": 1.0
+      "target": "podcast_summariser_demo_design_interaction"
     }
   ],
-  "hyperedges": []
+  "hyperedges": [],
+  "built_at_commit": "aaa2217ef704195eb1deb7143367bdf649da3634"
 }

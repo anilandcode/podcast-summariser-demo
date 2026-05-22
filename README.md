@@ -4,8 +4,8 @@ Paste a podcast RSS feed, load the latest episodes, transcribe one with
 Speechmatics Batch, then use Kimi through Featherless to generate chapters and
 shareable quote-card PNGs.
 
-This app is a fork of DotChat, but the PDF-specific ingest/chat routes have
-been replaced with a media workflow:
+This app is a fork of DotChat, but the original document workflow has been
+replaced with a media workflow and a Material 3 Expressive front page:
 
 1. `POST /api/feed` parses RSS and returns the latest 5 playable episodes.
 2. `POST /api/transcribe` submits an episode audio URL to Speechmatics.
@@ -18,11 +18,23 @@ been replaced with a media workflow:
 - Next.js 16 App Router
 - React 19
 - Tailwind v4
+- Material 3 Expressive-inspired interface system
 - Speechmatics Batch API with speaker diarization
 - `openai` npm package pointed at Featherless
 - `moonshotai/Kimi-K2-Instruct`
 - `fast-xml-parser`
 - `@vercel/og`
+
+## Design Assets
+
+Generated bitmap assets live in `public/generated/`:
+
+- `hero-media-collage.png`
+- `episode-texture-01.png` through `episode-texture-06.png`
+- `quote-card-texture.png`
+
+These are decorative; critical labels and actions are rendered in HTML or OG
+markup.
 
 ## Environment
 

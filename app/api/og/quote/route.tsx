@@ -1,6 +1,8 @@
 import { ImageResponse } from "next/og";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 
-export const runtime = "edge";
+export const runtime = "nodejs";
 
 function clamp(value: string | null, fallback: string, max: number) {
   const text = (value || fallback).replace(/\s+/g, " ").trim();
@@ -9,10 +11,11 @@ function clamp(value: string | null, fallback: string, max: number) {
 
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
-  const text = clamp(searchParams.get("text"), "A quote worth sharing.", 260);
+  const text = clamp(searchParams.get("text"), "A quote worth sharing.", 230);
   const speaker = clamp(searchParams.get("speaker"), "Speaker", 80);
-  const podcast = clamp(searchParams.get("podcast"), "Podcast Summariser", 100);
+  const podcast = clamp(searchParams.get("podcast"), "Podcast Summariser", 96);
   const download = searchParams.get("download") === "1";
+  const texture = readFileSync(join(process.cwd(), "public/generated/quote-card-texture.png")).toString("base64");
 
   return new ImageResponse(
     (
@@ -20,36 +23,112 @@ export async function GET(req: Request) {
         style={{
           width: "100%",
           height: "100%",
+          position: "relative",
           display: "flex",
-          flexDirection: "column",
-          justifyContent: "space-between",
-          padding: 56,
-          color: "#171717",
-          background: "linear-gradient(135deg, #fff7ed 0%, #f7efe5 40%, #ff5a3c 100%)",
+          overflow: "hidden",
+          color: "#050505",
+          background: "#b7b8b2",
           fontFamily: "Arial, Helvetica, sans-serif",
         }}
       >
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-          <div style={{ display: "flex", fontSize: 24, letterSpacing: 0, textTransform: "uppercase" }}>
-            Podcast Summariser
+        <img
+          src={`data:image/png;base64,${texture}`}
+          alt=""
+          width={1731}
+          height={909}
+          style={{
+            position: "absolute",
+            inset: 0,
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            opacity: 0.56,
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            inset: 34,
+            display: "flex",
+            border: "3px solid rgba(5,5,5,0.88)",
+            borderRadius: 42,
+            background: "rgba(238,239,232,0.84)",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            right: 72,
+            top: 72,
+            width: 190,
+            height: 190,
+            display: "flex",
+            borderRadius: 999,
+            background: "#ff5538",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            right: 118,
+            top: 118,
+            width: 98,
+            height: 98,
+            display: "flex",
+            borderRadius: 999,
+            background: "#050505",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            left: 74,
+            bottom: 72,
+            width: 152,
+            height: 152,
+            display: "flex",
+            borderRadius: 28,
+            background: "#f4fb48",
+            transform: "rotate(-8deg)",
+          }}
+        />
+        <div
+          style={{
+            position: "relative",
+            width: "100%",
+            height: "100%",
+            display: "flex",
+            flexDirection: "column",
+            justifyContent: "space-between",
+            padding: 72,
+          }}
+        >
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+            <div style={{ display: "flex", fontSize: 24, fontWeight: 900, textTransform: "uppercase" }}>
+              Podcast Summariser
+            </div>
+            <div style={{ display: "flex", gap: 10 }}>
+              <div style={{ display: "flex", width: 22, height: 22, borderRadius: 999, background: "#187c36" }} />
+              <div style={{ display: "flex", width: 22, height: 22, borderRadius: 999, background: "#b866ff" }} />
+              <div style={{ display: "flex", width: 22, height: 22, borderRadius: 999, background: "#050505" }} />
+            </div>
           </div>
-          <div style={{ width: 48, height: 48, background: "#171717" }} />
-        </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
-          <div style={{ display: "flex", fontSize: 72, lineHeight: 1.04, maxWidth: 980, fontWeight: 700 }}>
-            {`"${text}"`}
+          <div style={{ display: "flex", flexDirection: "column", gap: 28, maxWidth: 930 }}>
+            <div style={{ display: "flex", fontSize: 74, lineHeight: 0.98, fontWeight: 900 }}>
+              {`"${text}"`}
+            </div>
+            <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
+              <div style={{ display: "flex", width: 86, height: 5, borderRadius: 999, background: "#050505" }} />
+              <div style={{ display: "flex", fontSize: 32, fontWeight: 900 }}>{speaker}</div>
+            </div>
           </div>
-          <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-            <div style={{ width: 72, height: 2, background: "#171717" }} />
-            <div style={{ display: "flex", fontSize: 30, fontWeight: 700 }}>{speaker}</div>
-          </div>
-        </div>
 
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
-          <div style={{ display: "flex", fontSize: 24, maxWidth: 780 }}>{podcast}</div>
-          <div style={{ display: "flex", fontSize: 22, letterSpacing: 0, textTransform: "uppercase" }}>
-            anilpervaiz.com
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 40 }}>
+            <div style={{ display: "flex", maxWidth: 780, fontSize: 24, fontWeight: 700 }}>{podcast}</div>
+            <div style={{ display: "flex", fontSize: 22, fontWeight: 900, textTransform: "uppercase" }}>
+              anilpervaiz.com
+            </div>
           </div>
         </div>
       </div>
