@@ -5,7 +5,7 @@ Speechmatics Batch, then use Kimi through Featherless to generate chapters and
 shareable quote-card PNGs.
 
 This app is a fork of DotChat, but the original document workflow has been
-replaced with a media workflow and a Material 3 Expressive front page:
+replaced with a tool-first podcast media workflow:
 
 1. `POST /api/feed` parses RSS and returns the latest 5 playable episodes.
 2. `POST /api/transcribe` submits an episode audio URL to Speechmatics.
@@ -18,7 +18,7 @@ replaced with a media workflow and a Material 3 Expressive front page:
 - Next.js 16 App Router
 - React 19
 - Tailwind v4
-- Material 3 Expressive-inspired interface system
+- Responsive podcast workspace interface
 - Speechmatics Batch API with speaker diarization
 - `openai` npm package pointed at Featherless
 - `moonshotai/Kimi-K2-Instruct`
